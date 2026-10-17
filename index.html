@@ -135,8 +135,10 @@
   .proj:hover::after{opacity:1}
   .proj::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:.2s;
     background:linear-gradient(120deg,transparent,rgba(0,255,249,.06),transparent)}
-  .proj .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
-  .proj h4{font-family:var(--disp);font-weight:700;font-size:16px;color:#fff;margin:0;letter-spacing:.5px}
+  .proj .top{display:flex;align-items:center;justify-content:space-between;
+    flex-wrap:wrap;gap:8px;margin-bottom:12px}
+  .proj h4{font-family:var(--disp);font-weight:700;font-size:16px;color:#fff;margin:0;letter-spacing:.5px;
+    white-space:nowrap}
   .badge{font-size:11px;letter-spacing:1px;color:var(--purple);border:1px solid rgba(157,75,255,.35);
     border-radius:3px;padding:2px 8px;text-transform:uppercase;white-space:nowrap}
   .badge.prac{color:var(--muted);border-color:rgba(95,108,153,.4)}
@@ -304,7 +306,7 @@
 
     <div class="proj">
       <div class="top"><h4>rn-route-audit</h4><span class="badge">Python · GitHub Action · OSS</span></div>
-      <p><span data-lang="en">Published on the GitHub Marketplace. Gives designers, developers and QA one shared name per screen: it maps React Navigation routes to the screens that render them, so a designer can search the words they see on a frame and get the route name back. Validated against four real open-source apps · 60 tests · zero dependencies.</span><span data-lang="zh">已上架 GitHub Marketplace。讓設計師、工程師與 QA 對每個畫面有共同的名字：將 React Navigation 的 route 與實際渲染的畫面建成索引，設計師用 frame 上看得到的文字就能查到 route name。以四個真實開源專案驗證 · 60 個測試 · 零依賴。</span></p>
+      <p><span data-lang="en">Published on the GitHub Marketplace. Gives designers, developers and QA one shared name per screen: it maps React Navigation routes to the screens that render them, so a designer can search the words they see on a frame and get the route name back. Validated against four real open-source apps · 75 tests · zero dependencies.</span><span data-lang="zh">已上架 GitHub Marketplace。讓設計師、工程師與 QA 對每個畫面有共同的名字：將 React Navigation 的 route 與實際渲染的畫面建成索引，設計師用 frame 上看得到的文字就能查到 route name。以四個真實開源專案驗證 · 75 個測試 · 零依賴。</span></p>
       <a class="go" href="https://github.com/marketplace/actions/react-navigation-route-audit" target="_blank">▸ MARKETPLACE</a>
       &nbsp;&nbsp;<a class="go" href="https://github.com/estateangela/rn-route-audit" target="_blank">◤ SOURCE</a>
     </div>
@@ -347,23 +349,8 @@
       <a class="go" href="https://apple-website-2n0.pages.dev/" target="_blank">▸ LIVE DEMO</a>
     </div>
 
-    <div class="proj">
-      <div class="top"><h4>Weather App</h4><span class="badge">TypeScript</span></div>
-      <p><span data-lang="en">TypeScript weather app — live weather-API queries &amp; display.</span><span data-lang="zh">TypeScript 天氣查詢應用，串接天氣 API、即時查詢與呈現。</span></p>
-      <a class="go" href="https://estateangela.github.io/weather/" target="_blank">▸ LIVE DEMO</a>
-    </div>
 
-    <div class="proj">
-      <div class="top"><h4>Appium / Robot API</h4><span class="badge">Python · QA</span></div>
-      <p><span data-lang="en">Appium mobile-testing &amp; Robot Framework API-testing practice projects.</span><span data-lang="zh">Appium 行動測試與 Robot Framework API 測試練習專案。</span></p>
-      <a class="go" href="https://github.com/estateangela?tab=repositories" target="_blank">▸ VIEW REPOS</a>
-    </div>
 
-    <div class="proj">
-      <div class="top"><h4>MyChatGPTbot</h4><span class="badge">Python · AI</span></div>
-      <p><span data-lang="en">LLM-powered chatbot — exploring AI apps &amp; automation.</span><span data-lang="zh">串接 LLM 的聊天機器人，探索 AI 應用與自動化。</span></p>
-      <a class="go" href="https://github.com/estateangela/MyChatGPTbot" target="_blank">▸ VIEW REPO</a>
-    </div>
 
   </div>
 </div></section>
