@@ -284,8 +284,8 @@
     <span class="chip">Regression</span><span class="chip">Appium / Selenium</span><span class="chip">Allure</span>
   </div></div>
   <div class="skillgroup"><div class="lbl">Tech</div><div class="chips">
-    <span class="chip">Python</span><span class="chip">SQL / PostgreSQL</span>
-    <span class="chip">Git / GitHub Actions</span><span class="chip">CI Security (Snyk)</span>
+    <span class="chip">Python</span><span class="chip">Go</span><span class="chip">SQL / PostgreSQL</span>
+    <span class="chip">Git / GitHub Actions</span><span class="chip">CI/CD · Docker</span><span class="chip">CI Security (Snyk)</span>
     <span class="chip">Jira / JQL</span><span class="chip">Flutter / Dart</span>
   </div></div>
   <div class="skillgroup"><div class="lbl">Design</div><div class="chips">
@@ -303,6 +303,20 @@
   <h2 class="sh"><span class="n">03 //</span> <span class="glitch" data-text="WORK &amp; PROJECTS">WORK &amp; PROJECTS</span></h2>
   <div class="sub">selected builds</div>
   <div class="grid">
+
+    <div class="proj">
+      <div class="top"><h4>geo-velocity-guard</h4><span class="badge">Go · CI/CD · Postgres</span></div>
+      <p><span data-lang="en">A risk rule (3 countries in 12 hours → gray list) wrapped in a production-style pipeline: race-checked unit tests, row-locking tests against real Postgres, a container smoke test, then one image promoted from staging to production behind my approval. Real deploys caught what tests couldn't — on two hosting platforms every user resolved to the proxy's IP, so the rule could never fire.</span><span data-lang="zh">一條風控規則（12 小時內出現 3 個國家 → 列入灰名單），外面包著接近正式環境的交付流程：含 race 檢查的單元測試、對真實 Postgres 的鎖定測試、容器 smoke test，同一個映像從 staging 經我核准後推到 production。實際部署抓到測試抓不到的問題 —— 在兩個託管平台上，所有使用者都被判斷成 proxy 的 IP，規則永遠不會觸發。</span></p>
+      <a class="go" href="https://geo-velocity-guard.onrender.com" target="_blank">▸ LIVE DEMO</a>
+      &nbsp;&nbsp;<a class="go" href="https://github.com/estateangela/geo-velocity-guard" target="_blank">◤ SOURCE</a>
+    </div>
+
+    <div class="proj">
+      <div class="top"><h4>deploy-and-verify</h4><span class="badge">Bash · GitHub Action · OSS</span></div>
+      <p><span data-lang="en">Published on the GitHub Marketplace. Deploy hooks return when a deploy is <i>queued</i>, so a smoke test right after often hits the old version and proves nothing. This action deploys the exact image CI tested, then waits until the service itself reports the new commit. Extracted from geo-velocity-guard, which deploys through it.</span><span data-lang="zh">已上架 GitHub Marketplace。deploy hook 在部署「排入佇列」時就回傳，緊接著跑的 smoke test 常常測到舊版本，等於沒測。這個 Action 部署 CI 測過的同一個映像，並等到服務自己回報新的 commit 才放行。從 geo-velocity-guard 抽出，該專案的部署就是用它。</span></p>
+      <a class="go" href="https://github.com/marketplace/actions/deploy-and-verify" target="_blank">▸ MARKETPLACE</a>
+      &nbsp;&nbsp;<a class="go" href="https://github.com/estateangela/deploy-and-verify-action" target="_blank">◤ SOURCE</a>
+    </div>
 
     <div class="proj">
       <div class="top"><h4>rn-route-audit</h4><span class="badge">Python · GitHub Action · OSS</span></div>
