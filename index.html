@@ -278,17 +278,20 @@
     <span class="chip">Behave (BDD)</span><span class="chip">Robot Framework</span>
     <span class="chip">Appium / Selenium</span><span class="chip">Allure</span>
     <span class="chip">Integration Tests on Real Postgres</span>
+    <span class="chip hot">Black-box Testing with Known Answers</span><span class="chip">Golden Test Vectors</span>
+    <span class="chip">Cross-language Parity Tests</span>
   </div></div>
   <div class="skillgroup"><div class="lbl">CI/CD</div><div class="chips">
     <span class="chip hot">GitHub Actions</span><span class="chip">Publishing to the Marketplace</span>
     <span class="chip">Docker</span><span class="chip">Staged Deploys &amp; Approvals</span>
     <span class="chip">Dependabot / release-please</span><span class="chip">Snyk</span>
+    <span class="chip">Publishing to npm · crates.io · Go</span><span class="chip">Deploy-then-Verify</span>
   </div></div>
   <div class="skillgroup"><div class="lbl">Building with AI</div><div class="chips">
     <span class="chip hot">AI Coding Agents</span><span class="chip">AI-Assisted API Test Tool</span>
   </div></div>
   <div class="skillgroup"><div class="lbl">Languages</div><div class="chips">
-    <span class="chip">Python</span><span class="chip">Go</span><span class="chip">SQL / PostgreSQL</span>
+    <span class="chip">Python</span><span class="chip">Go</span><span class="chip">Rust → WebAssembly</span><span class="chip">SQL / PostgreSQL</span>
   </div></div>
   <div class="skillgroup"><div class="lbl">Design &amp; Frontend</div><div class="chips">
     <span class="chip hot">Figma</span><span class="chip">Prototyping</span>
@@ -298,6 +301,7 @@
     <span class="chip">Crypto Exchange</span><span class="chip">Deposits &amp; Withdrawals</span>
     <span class="chip">KYC / AML</span><span class="chip">Travel Rule</span>
     <span class="chip">Transaction Monitoring</span><span class="chip">Financial Reconciliation</span>
+    <span class="chip">Sanctions Screening (OFAC)</span><span class="chip">KYT / Blockchain Analytics</span>
   </div></div>
   <div class="skillgroup"><div class="lbl">Ways of Working</div><div class="chips">
     <span class="chip">Spec Review</span><span class="chip">Release Sign-off</span><span class="chip">Jira / JQL</span>
@@ -310,6 +314,26 @@
   <div class="grid">
 
     <div class="proj">
+      <div class="top"><h4>Address Lens</h4><span class="badge">Go · OFAC · CI/CD</span></div>
+      <p><span data-lang="en">Paste a wallet address: it works out the chain, then checks GoPlus, the official OFAC sanctions list and Chainabuse side by side. There is no "safe", only "no record", and every card says what that source doesn't cover. Measuring the sources found GoPlus flags 30 of 30 sanctioned Ethereum addresses but 0 of 30 on TRON, so on TRON its card now says its "no record" means little.</span><span data-lang="zh">貼上錢包地址，自動判斷是哪條鏈，再把 GoPlus、OFAC 官方制裁名單、Chainabuse 三個來源的結果並排顯示。沒有「安全」這個結果，只有「沒有紀錄」，而且每張卡片都寫清楚這個來源沒查什麼。實測各來源後發現：OFAC 制裁名單上的以太坊地址 GoPlus 標記了 30 個裡的 30 個，TRON 卻是 30 個裡的 0 個，所以在 TRON 上，它的卡片會直接說明「沒有紀錄」參考價值很低。</span></p>
+      <a class="go" href="https://address-lens.onrender.com" target="_blank">▸ LIVE DEMO</a>
+      &nbsp;&nbsp;<a class="go" href="https://github.com/Jest-Test-Team/address-lens" target="_blank">◤ SOURCE</a>
+    </div>
+
+    <div class="proj">
+      <div class="top"><h4>onchain-qa</h4><span class="badge">Rust · WASM · npm / Go</span></div>
+      <p><span data-lang="en">Test inputs for KYT and blockchain-tracing tools: tricky addresses with the answer a correct tool should give, a ledger check that tells real gaps from rows that only look wrong, and chain detection for TRON, EVM, Bitcoin and Solana. One Rust core compiled to WebAssembly and published to npm, crates.io and Go; CI holds all three to byte-identical output. Address Lens uses it to detect chains.</span><span data-lang="zh">給 KYT 與鏈上追蹤工具用的測試輸入：附上正確答案的刁鑽地址、能分辨「真的缺漏」和「只是看起來錯」的帳本檢查，以及 TRON、EVM、比特幣、Solana 的鏈種辨識。一份 Rust 核心編譯成 WebAssembly，發布到 npm、crates.io 和 Go；CI 確保三個版本的輸出逐字相同。Address Lens 就是用它判斷鏈種。</span></p>
+      <a class="go" href="https://www.npmjs.com/package/onchain-qa" target="_blank">▸ NPM</a>
+      &nbsp;&nbsp;<a class="go" href="https://github.com/Jest-Test-Team/onchain-qa" target="_blank">◤ SOURCE</a>
+    </div>
+
+    <div class="proj">
+      <div class="top"><h4>onchain-analytics-qa-kit</h4><span class="badge">QA Method · KYT</span></div>
+      <p><span data-lang="en">How to test a tool you can't see inside: feed it inputs whose correct answers are known in advance. Testing three KYT tools on one public scam report produced 11 findings; one tool gave the same "low risk, 100" to a known address, a never-used address and a mistyped one. The method and its inputs became onchain-qa.</span><span data-lang="zh">怎麼測試一個看不到內部的工具：餵它事先知道正確答案的輸入。用一份公開詐騙案例測試三個 KYT 工具，整理出 11 個發現；其中一個工具對已知地址、從沒用過的地址、打錯字的地址，都給了一樣的「低風險，100 分」。這套方法和測試輸入後來變成了 onchain-qa。</span></p>
+      <a class="go" href="https://github.com/estateangela/onchain-analytics-qa-kit" target="_blank">◤ SOURCE</a>
+    </div>
+
+    <div class="proj">
       <div class="top"><h4>geo-velocity-guard</h4><span class="badge">Go · CI/CD · Postgres</span></div>
       <p><span data-lang="en">A risk rule (3 countries in 12 hours → gray list) wrapped in a production-style pipeline: race-checked unit tests, row-locking tests against real Postgres, a container smoke test, then one image promoted from staging to production behind my approval. Real deploys caught what tests couldn't — on two hosting platforms every user resolved to the proxy's IP, so the rule could never fire.</span><span data-lang="zh">一條風控規則（12 小時內出現 3 個國家 → 列入灰名單），外面包著接近正式環境的交付流程：含 race 檢查的單元測試、對真實 Postgres 的鎖定測試、容器 smoke test，同一個映像從 staging 經我核准後推到 production。實際部署抓到測試抓不到的問題 —— 在兩個託管平台上，所有使用者都被判斷成 proxy 的 IP，規則永遠不會觸發。</span></p>
       <a class="go" href="https://geo-velocity-guard.onrender.com" target="_blank">▸ LIVE DEMO</a>
@@ -318,7 +342,7 @@
 
     <div class="proj">
       <div class="top"><h4>deploy-and-verify</h4><span class="badge">Bash · GitHub Action · OSS</span></div>
-      <p><span data-lang="en">Published on the GitHub Marketplace. Deploy hooks return when a deploy is <i>queued</i>, so a smoke test right after often hits the old version and proves nothing. This action deploys the exact image CI tested, then waits until the service itself reports the new commit. Extracted from geo-velocity-guard, which deploys through it.</span><span data-lang="zh">已上架 GitHub Marketplace。deploy hook 在部署「排入佇列」時就回傳，緊接著跑的 smoke test 常常測到舊版本，等於沒測。這個 Action 部署 CI 測過的同一個映像，並等到服務自己回報新的 commit 才放行。從 geo-velocity-guard 抽出，該專案的部署就是用它。</span></p>
+      <p><span data-lang="en">Published on the GitHub Marketplace. Deploy hooks return when a deploy is <i>queued</i>, so a smoke test right after often hits the old version and proves nothing. This action deploys the exact image CI tested, then waits until the service itself reports the new commit. Extracted from geo-velocity-guard; it and Address Lens both deploy through it.</span><span data-lang="zh">已上架 GitHub Marketplace。deploy hook 在部署「排入佇列」時就回傳，緊接著跑的 smoke test 常常測到舊版本，等於沒測。這個 Action 部署 CI 測過的同一個映像，並等到服務自己回報新的 commit 才放行。從 geo-velocity-guard 抽出，它和 Address Lens 的部署都是用這個 Action。</span></p>
       <a class="go" href="https://github.com/marketplace/actions/deploy-and-verify" target="_blank">▸ MARKETPLACE</a>
       &nbsp;&nbsp;<a class="go" href="https://github.com/estateangela/deploy-and-verify-action" target="_blank">◤ SOURCE</a>
     </div>
